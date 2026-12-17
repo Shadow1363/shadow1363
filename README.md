@@ -21,11 +21,12 @@ tldev/dorso
 
 ## 🌍 Open source I've contributed to
 <!-- CONTRIB:START -->
-- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) ⭐ 28,019
-- [tldev/dorso](https://github.com/tldev/dorso) ⭐ 2,672
+- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) ⭐ 28,024
+- [tldev/dorso](https://github.com/tldev/dorso) ⭐ 2,673
 - [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2) ⭐ 1,747
 - [discohaus/discopanel](https://github.com/discohaus/discopanel) ⭐ 370
-- [mateo-cogeanu/ProsperoCraft](https://github.com/mateo-cogeanu/ProsperoCraft) ⭐ 67
+- [darkxex/ps5-homebrew-catalog](https://github.com/darkxex/ps5-homebrew-catalog) ⭐ 91
+- [mateo-cogeanu/ProsperoCraft](https://github.com/mateo-cogeanu/ProsperoCraft) ⭐ 68
 - [athNdev/carbonpanel](https://github.com/athNdev/carbonpanel) ⭐ 6
 - [stablebox/stablebar-packages](https://github.com/stablebox/stablebar-packages) ⭐ 5
 <!-- CONTRIB:END -->
