@@ -17,6 +17,7 @@ const favourites = {
 <!-- CONTRIB:INCLUDE
 Swordpdf/PS5SX2
 tldev/dorso
+darkxex/ps5-homebrew-catalog
 -->
 
 ## 🌍 Open source I've contributed to
