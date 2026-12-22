@@ -22,14 +22,14 @@ darkxex/ps5-homebrew-catalog
 
 ## 🌍 Open source I've contributed to
 <!-- CONTRIB:START -->
-- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) ⭐ 28,060
-- [tldev/dorso](https://github.com/tldev/dorso) ⭐ 2,673
-- [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2) ⭐ 1,749
+- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) ⭐ 28,064
+- [tldev/dorso](https://github.com/tldev/dorso) ⭐ 2,674
+- [Swordpdf/PS5SX2](https://github.com/Swordpdf/PS5SX2) ⭐ 1,751
 - [discohaus/discopanel](https://github.com/discohaus/discopanel) ⭐ 371
 - [darkxex/ps5-homebrew-catalog](https://github.com/darkxex/ps5-homebrew-catalog) ⭐ 94
 - [mateo-cogeanu/ProsperoCraft](https://github.com/mateo-cogeanu/ProsperoCraft) ⭐ 68
+- [carbon-mine/carbonpanel](https://github.com/carbon-mine/carbonpanel) ⭐ 7
 - [stablebox/stablebar-packages](https://github.com/stablebox/stablebar-packages) ⭐ 7
-- [carbon-mine/carbonpanel](https://github.com/carbon-mine/carbonpanel) ⭐ 6
 <!-- CONTRIB:END -->
 
 # 📝 Blog posts
